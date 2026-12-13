@@ -68,7 +68,7 @@ struct HrZoneRange {
     HrZoneRange(const QDate &b, const QDate &e) :
         begin(b), end(e), lt(0), hrZonesSetFromLT(false) {}
     HrZoneRange(const QDate &b, const QDate &e, int _lt, int _restHr, int _maxHr) :
-        begin(b), end(e), lt(_lt), restHr(_restHr), maxHr(_maxHr), hrZonesSetFromLT(false) {}
+        begin(b), end(e), lt(_lt), restHr(_restHr), maxHr(_maxHr), hrZonesSetFromLT(true) {}
 
     // used by qSort()
     bool operator< (HrZoneRange right) const {
