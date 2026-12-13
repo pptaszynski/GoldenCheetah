@@ -552,6 +552,7 @@ SOURCES += \
         HelpWindow.cpp \
         HistogramWindow.cpp \
         HomeWindow.cpp \
+        HRBikeScore.cpp \
         HrTimeInZone.cpp \
         HrZones.cpp \
         HrPwPlot.cpp \
